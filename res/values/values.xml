@@ -1,0 +1,12 @@
+<resources>
+ <string name="app_name">开屏轻跳</string>
+ <string name="explain">在选择的应用开启后 8 秒内识别开屏跳过按钮。开启应用内功能后，使用期间也会检查标明“关闭广告”或“跳过广告”的按钮。不联网、不保存界面。可在开屏轻跳内分别关闭。</string>
+ <style name="Light" parent="android:style/Theme.Material.Light.NoActionBar">
+  <item name="android:colorAccent">#006C65</item>
+  <item name="android:statusBarColor">#F4F7F7</item>
+  <item name="android:navigationBarColor">#F4F7F7</item>
+  <item name="android:windowLightStatusBar">true</item>
+  <item name="android:windowLightNavigationBar">true</item>
+  <item name="android:windowBackground">#F4F7F7</item>
+ </style>
+</resources>

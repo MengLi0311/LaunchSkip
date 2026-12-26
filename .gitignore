@@ -1,0 +1,35 @@
+# Build artifacts, local APK signing keys and passwords
+/build/
+**/build/
+*.apk
+*.idsig
+*.aab
+*.p12
+*.jks
+*.keystore
+*.pkcs12
+*.pem
+*.key
+*.der
+private-pass
+key.properties
+keystore.properties
+signing.properties
+adbkey*
+.android/
+.env
+.env.*
+local.properties
+
+# Local development and device diagnostics
+.gradle/
+.idea/
+*.iml
+.DS_Store
+__MACOSX/
+*.log
+*.hprof
+*.class
+*.zip
+*.bak
+*.swp
